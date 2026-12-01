@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>전세 vs 월세(반전세) 주거비 비교 계산기 — 월 실질 주거비 | 스마트 계산기</title>
+<meta name="description" content="전세 보증금·전세자금대출 금리·월세·관리비를 넣으면 대출이자와 보증금 기회비용까지 반영한 월 실질 주거비를 비교합니다. 전월세 전환율과 월세 손익분기점도 함께 계산합니다.">
+<link rel="canonical" href="https://__SITE_URL__/jeonse-vs-monthly/">
+<meta name="robots" content="index,follow">
+<meta name="author" content="스마트 계산기">
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1015" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="스마트 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="전세 vs 월세 주거비 비교 계산기">
+<meta property="og:description" content="대출이자·보증금 기회비용·관리비까지 넣고 월 실질 주거비를 비교합니다.">
+<meta property="og:url" content="https://__SITE_URL__/jeonse-vs-monthly/">
+<meta property="og:image" content="https://__SITE_URL__/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="전세 vs 월세 주거비 비교 | 스마트 계산기">
+<meta name="twitter:description" content="전세와 월세, 진짜 비용은 얼마일까.">
+<meta name="twitter:image" content="https://__SITE_URL__/assets/og.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "전세 vs 월세 주거비 비교 계산기",
+      "url": "https://__SITE_URL__/jeonse-vs-monthly/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "주거비 계산",
+      "operatingSystem": "웹 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "browserRequirements": "자바스크립트 필요",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "description": "전세와 월세(반전세)의 대출이자, 보증금 기회비용, 월세, 관리비를 합친 월 실질 주거비를 비교하는 무료 계산기입니다.",
+      "publisher": { "@type": "Organization", "name": "스마트 계산기", "url": "https://__SITE_URL__/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://__SITE_URL__/" },
+        { "@type": "ListItem", "position": 2, "name": "전세 vs 월세 계산기", "item": "https://__SITE_URL__/jeonse-vs-monthly/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "전세가 월세보다 항상 유리한가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 전세는 목돈이 묶이고 그 돈의 이자(기회비용)와 전세자금대출 이자가 비용입니다. 대출금리가 높거나 보증금이 크면 월세가 더 싸질 수 있습니다. 이 계산기로 같은 집의 두 조건을 넣어 비교해 보세요." } },
+        { "@type": "Question", "name": "보증금 기회비용은 왜 넣나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "보증금은 돌려받지만 그 기간 동안 은행에 넣어 둘 수 없는 돈입니다. 예금금리만큼 포기한 이자를 주거비로 보는 것이 실제 부담을 더 정확히 보여줍니다." } },
+        { "@type": "Question", "name": "전월세 전환율은 어떻게 보나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "월세 × 12를 (전세보증금 − 월세보증금)으로 나눈 비율입니다. 전세를 월세로 바꿀 때 적용되는 이자율로, 이 값이 낮을수록 보증금을 줄이는 대신 내는 월세가 싸다는 뜻입니다. 주택임대차보호법상 전환율 상한은 한국은행 기준금리에 2%포인트를 더한 수준입니다." } },
+        { "@type": "Question", "name": "월세 세액공제도 반영되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "선택 항목으로 넣을 수 있습니다. 무주택 세대주가 총급여 8,000만원 이하라면 월세의 15~17%를 연말정산에서 돌려받으므로, 그 금액을 12로 나눠 월 주거비에서 빼면 실제 부담이 보입니다." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><span class="brand-mark">계</span>스마트 계산기</a>
+    <nav class="nav" aria-label="계산기 목록">
+      <a href="../salary/">연봉 실수령액</a>
+      <a href="../rent-credit/">월세 세액공제</a>
+      <a href="../jeonse-vs-monthly/">전세 vs 월세</a>
+      <a href="../savings/">적금·예금</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="다크 모드로 전환">☾</button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="위치">
+      <a href="../">홈</a><span>/</span>전세 vs 월세 주거비
+    </nav>
+
+    <div class="hero">
+      <h1>전세 vs 월세(반전세) 주거비 비교</h1>
+      <p class="lede">전세는 월세가 0원이지만 보증금이라는 목돈이 묶이고, 대출을 받으면 이자가 나갑니다. 두 조건의 <b>월 실질 주거비</b>를 같은 기준으로 계산해 비교합니다.</p>
+      <span class="stamp">2026년 기준 · 최종 확인 2026-12-01</span>
+    </div>
+
+    <div class="calc-grid">
+      <form class="card" id="housingForm" autocomplete="off">
+        <div class="card-head"><h2>두 조건 입력</h2><span>만원 단위</span></div>
+
+        <fieldset>
+          <legend>① 전세</legend>
+          <div class="field">
+            <label for="depositA">전세 보증금</label>
+            <div class="input-unit">
+              <input type="text" id="depositA" inputmode="decimal" value="20000" data-unit="man" autocomplete="off">
+              <span class="unit">만원</span>
+            </div>
+            <span class="unit-hint"></span>
+          </div>
+          <div class="two-col">
+            <div class="field">
+              <label for="loanA">전세자금대출</label>
+              <div class="input-unit">
+                <input type="text" id="loanA" inputmode="decimal" value="15000" data-unit="man" autocomplete="off">
+                <span class="unit">만원</span>
+              </div>
+              <span class="unit-hint"></span>
+            </div>
+            <div class="field">
+              <label for="rateA">대출금리 <span class="sub">(연)</span></label>
+              <div class="input-unit">
+                <input type="text" id="rateA" inputmode="decimal" value="3.5" autocomplete="off">
+                <span class="unit">%</span>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label for="adminA">관리비 <span class="sub">(월)</span></label>
+            <div class="input-unit">
+              <input type="text" id="adminA" inputmode="decimal" value="8" data-unit="man" autocomplete="off">
+              <span class="unit">만원</span>
+            </div>
+            <span class="unit-hint"></span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>② 월세 · 반전세</legend>
+          <div class="two-col">
+            <div class="field">
+              <label for="depositB">보증금</label>
+              <div class="input-unit">
+                <input type="text" id="depositB" inputmode="decimal" value="1000" data-unit="man" autocomplete="off">
+                <span class="unit">만원</span>
+              </div>
+              <span class="unit-hint"></span>
+            </div>
+            <div class="field">
+              <label for="rentB">월세</label>
+              <div class="input-unit">
+                <input type="text" id="rentB" inputmode="decimal" value="80" data-unit="man" autocomplete="off">
+                <span class="unit">만원</span>
+              </div>
+              <span class="unit-hint"></span>
+            </div>
+          </div>
+          <div class="two-col">
+            <div class="field">
+              <label for="loanB">보증금 대출</label>
+              <div class="input-unit">
+                <input type="text" id="loanB" inputmode="decimal" value="0" data-unit="man" autocomplete="off">
+                <span class="unit">만원</span>
+              </div>
+              <span class="unit-hint"></span>
+            </div>
+            <div class="field">
+              <label for="rateB">대출금리 <span class="sub">(연)</span></label>
+              <div class="input-unit">
+                <input type="text" id="rateB" inputmode="decimal" value="6.0" autocomplete="off">
+                <span class="unit">%</span>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label for="adminB">관리비 <span class="sub">(월)</span></label>
+            <div class="input-unit">
+              <input type="text" id="adminB" inputmode="decimal" value="8" data-unit="man" autocomplete="off">
+              <span class="unit">만원</span>
+            </div>
+            <span class="unit-hint"></span>
+          </div>
+        </fieldset>
+
+        <div class="two-col">
+          <div class="field">
+            <label for="depRate">내 돈의 예금금리 <span class="sub">(연)</span></label>
+            <div class="input-unit">
+              <input type="text" id="depRate" inputmode="decimal" value="3.0" autocomplete="off">
+              <span class="unit">%</span>
+            </div>
+            <span class="unit-hint">보증금 기회비용 계산에 씁니다</span>
+          </div>
+          <div class="field">
+            <label for="years">거주 기간</label>
+            <div class="input-unit">
+              <input type="text" id="years" inputmode="decimal" value="2" autocomplete="off">
+              <span class="unit">년</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="rentCredit">월세 세액공제 예상 환급액 <span class="sub">(연, 선택)</span></label>
+          <div class="input-unit">
+            <input type="text" id="rentCredit" inputmode="decimal" value="0" data-unit="man" autocomplete="off">
+            <span class="unit">만원</span>
+          </div>
+          <span class="unit-hint"></span>
+          <p style="margin:8px 0 0;font-size:.78rem;color:var(--muted)">무주택 세대주라면 <a href="../rent-credit/">월세 세액공제 계산기</a>에서 환급액을 먼저 확인해 넣어 보세요.</p>
+        </div>
+
+        <button class="btn" type="submit">주거비 비교하기</button>
+      </form>
+
+      <section class="result-panel" aria-label="비교 결과">
+        <div class="card">
+          <div id="resultCard">
+            <div class="callout good" id="verdictBox" role="status" aria-live="polite" aria-atomic="true">
+              <p><b id="verdictTitle">계산 중…</b><br><span id="verdictDesc" style="font-size:.86rem"></span></p>
+            </div>
+
+            <div class="stat-grid" style="margin-top:14px">
+              <div class="stat"><span class="stat-label">전세 주거비</span><span class="stat-value" id="costA">0원</span></div>
+              <div class="stat"><span class="stat-label">월세 주거비</span><span class="stat-value" id="costB">0원</span></div>
+              <div class="stat"><span class="stat-label">월 차액</span><span class="stat-value" id="diffMonth">0원</span></div>
+              <div class="stat"><span class="stat-label">총 차액</span><span class="stat-value" id="diffTotal">0원</span></div>
+            </div>
+
+            <div class="bar-compare" id="bars"></div>
+
+            <div class="scroll-x">
+              <table class="data">
+                <caption>월 비용 구성 (원)</caption>
+                <thead><tr><th scope="col">항목</th><th scope="col">전세</th><th scope="col">월세</th></tr></thead>
+                <tbody>
+                  <tr><td>대출 이자</td><td class="num" id="rowLoanA">-</td><td class="num" id="rowLoanB">-</td></tr>
+                  <tr><td>보증금 기회비용</td><td class="num" id="rowDepA">-</td><td class="num" id="rowDepB">-</td></tr>
+                  <tr><td>월세</td><td class="num">0</td><td class="num" id="rowRentB">-</td></tr>
+                  <tr><td>관리비</td><td class="num" id="rowAdminA">-</td><td class="num" id="rowAdminB">-</td></tr>
+                  <tr><td>세액공제 반영</td><td class="num">0</td><td class="num" id="rowCreditB">-</td></tr>
+                  <tr class="total"><td>월 실질 주거비</td><td class="num" id="rowTotalA">-</td><td class="num" id="rowTotalB">-</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <details class="process" open>
+              <summary>추가 지표</summary>
+              <div class="inner">
+                <div class="kv"><span>전월세 전환율</span><b id="convRate">-</b></div>
+                <div class="kv"><span>월세가 이 금액 이하면 월세 유리</span><b id="breakEven">-</b></div>
+                <div class="kv"><span>연 차액</span><b id="diffYear">-</b></div>
+                <div class="kv"><span>전세 목돈 (내 돈)</span><b id="myCashA">-</b></div>
+                <div class="kv"><span>월세 목돈 (내 돈)</span><b id="myCashB">-</b></div>
+              </div>
+            </details>
+            <div style="margin-top:12px"><button class="btn ghost" type="button" data-copy="resultCard">결과 복사</button></div>
+          </div>
+
+          <div class="callout warn">
+            <p><b>숫자 밖의 비용</b> 전세는 보증금을 돌려받지 못할 위험(전세보증금 반환보증 가입 권장)과 갱신 때 보증금 인상 부담이, 월세는 월세 인상 부담이 있습니다. 대출금리가 변동되면 결과도 달라집니다.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고">
+      <!-- AD-SLOT: 애드센스 광고 단위 코드를 여기에 넣으세요. -->
+    </aside>
+
+    <section class="card prose">
+      <h2>전세가 공짜가 아닌 이유</h2>
+      <p>전세는 매달 나가는 월세가 없어 싸 보이지만, 두 가지 비용이 숨어 있습니다.</p>
+      <ul>
+        <li><b>전세자금대출 이자</b> — 보증금의 일부를 빌렸다면 매달 이자가 나갑니다. 예: 1억 5,000만원을 연 3.5%로 빌리면 월 437,500원.</li>
+        <li><b>보증금 기회비용</b> — 내 돈으로 넣은 보증금은 계약 기간 동안 묶입니다. 그 돈을 예금에 넣었다면 받았을 이자(연 3%면 1억에月 25만원)를 포기한 셈입니다.</li>
+      </ul>
+      <p>월세도 보증금이 있으니 같은 방식으로 계산해야 공정하게 비교됩니다. 이 계산기는 두 조건 모두 <b>대출이자 + 보증금 기회비용 + 월세 + 관리비</b>를 더하고, 월세 세액공제 환급액은 빼서 보여 줍니다.</p>
+
+      <h2>전월세 전환율 — 월세가 비싼지 판단하는 기준</h2>
+      <p>전환율은 <b>(월세 × 12) ÷ (전세보증금 − 월세보증금) × 100</b>으로 계산합니다. 보증금을 1억 줄이는 대신 월세를 얼마로 올렸는지를 나타내는 이자율입니다.</p>
+      <p>예를 들어 전세 2억, 월세 보증금 1,000만원·월 80만원이라면 (80만 × 12) ÷ 1억 9,000만 = 5.05%입니다. 전환율이 시중 대출금리보다 높으면 보증금을 빌려 전세로 가는 쪽이, 낮으면 월세 쪽이 유리한 경우가 많습니다.</p>
+      <p>주택임대차보호법은 전환율 상한을 한국은행 기준금리에 2%포인트를 더한 수준으로 정하고 있습니다. 이보다 높게 책정된 계약은 내용을 확인해 보세요.</p>
+
+      <h2>비교할 때 놓치기 쉬운 것</h2>
+      <ul>
+        <li><b>관리비 차이</b> — 같은 평수라도 전세 건물과 월세 건물의 관리비가 다릅니다. 두 조건의 관리비를 각각 넣으세요.</li>
+        <li><b>대출 한도와 금리</b> — 전세자금대출은 보증금의 최대 80% 안팎이지만 보증기관 심사, 소득 요건에 따라 달라집니다. 월세보증금 대출은 금리가 더 높은 경우가 많습니다.</li>
+        <li><b>거주 기간</b> — 전세는 보통 2년 단위 계약이라 1년만 살면 중도해지 비용이 생깁니다. 2년 이상 거주할 때 비교가 정확합니다.</li>
+        <li><b>세액공제</b> — 월세는 무주택 세대주·총급여 8,000만원 이하라면 연 1,000만원 한도로 15~17%를 돌려받습니다. 전세는 이 공제가 없습니다.</li>
+      </ul>
+
+      <h2>자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>전세가 월세보다 항상 유리한가요?</summary>
+          <div class="answer"><p>아닙니다. 전세는 목돈이 묶이고 그 돈의 이자(기회비용)와 전세자금대출 이자가 비용입니다. 대출금리가 높거나 보증금이 크면 월세가 더 싸질 수 있습니다. 이 계산기로 같은 집의 두 조건을 넣어 비교해 보세요.</p></div>
+        </details>
+        <details>
+          <summary>보증금 기회비용은 왜 넣나요?</summary>
+          <div class="answer"><p>보증금은 돌려받지만 그 기간 동안 은행에 넣어 둘 수 없는 돈입니다. 예금금리만큼 포기한 이자를 주거비로 보는 것이 실제 부담을 더 정확히 보여줍니다. 예금금리를 0%로 바꾸면 이 항목 없이 비교할 수도 있습니다.</p></div>
+        </details>
+        <details>
+          <summary>전월세 전환율은 어떻게 보나요?</summary>
+          <div class="answer"><p>월세 × 12를 (전세보증금 − 월세보증금)으로 나눈 비율입니다. 전세를 월세로 바꿀 때 적용되는 이자율로, 이 값이 낮을수록 보증금을 줄이는 대신 내는 월세가 싸다는 뜻입니다. 주택임대차보호법상 전환율 상한은 한국은행 기준금리에 2%포인트를 더한 수준입니다.</p></div>
+        </details>
+        <details>
+          <summary>월세 세액공제도 반영되나요?</summary>
+          <div class="answer"><p>선택 항목으로 넣을 수 있습니다. 무주택 세대주가 총급여 8,000만원 이하라면 월세의 15~17%를 연말정산에서 돌려받으므로, 그 금액을 12로 나눠 월 주거비에서 빼면 실제 부담이 보입니다.</p></div>
+        </details>
+        <details>
+          <summary>반전세는 어떻게 넣나요?</summary>
+          <div class="answer"><p>월세 칸에 반전세 월세를, 보증금 칸에 전세보다 낮은 보증금을 넣으면 됩니다. 전세 조건과 비교하면 보증금을 얼마나 줄이고 월세를 얼마나 늘리는 게 유리한지 바로 보입니다.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>다른 계산기</h2>
+      <div class="related">
+        <a href="../salary/">연봉 실수령액<small>4대보험·소득세 공제 후 월급</small></a>
+        <a href="../rent-credit/">월세 세액공제<small>두 공제 중 유리한 쪽 비교</small></a>
+        <a href="../savings/">적금·예금 만기 실수령액<small>보증금 굴렸을 때 이자</small></a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="바닥글">
+      <a href="../">홈</a>
+      <a href="../salary/">연봉 실수령액</a>
+      <a href="../rent-credit/">월세 세액공제</a>
+      <a href="../jeonse-vs-monthly/">전세 vs 월세</a>
+      <a href="../savings/">적금·예금</a>
+    </nav>
+    <p>스마트 계산기 — 직장인·자취생 필수 계산기. 2026년 기준(최종 확인 2026-12-01).</p>
+    <p>계산 결과는 입력값으로 만든 참고값입니다. 금리·대출 조건·계약 내용에 따라 실제 금액이 달라질 수 있으며, 금융·법률 자문이 아닙니다. 입력한 값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</p>
+  </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+<script src="../assets/calc-housing.js"></script>
+</body>
+</html>

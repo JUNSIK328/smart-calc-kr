@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>월세 세액공제 vs 현금영수증 소득공제 계산기 (2026) — 뭐가 유리할까 | 스마트 계산기</title>
+<meta name="description" content="2026년 기준 월세 세액공제(총급여 5,500만원 이하 17%, 8,000만원 이하 15%, 연 1,000만원 한도)와 월세 현금영수증 소득공제(30%, 총급여 25% 초과분)를 내 총급여·월세로 비교해 유리한 쪽과 예상 환급액을 계산합니다.">
+<link rel="canonical" href="https://__SITE_URL__/rent-credit/">
+<meta name="robots" content="index,follow">
+<meta name="author" content="스마트 계산기">
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1015" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="스마트 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="월세 세액공제 vs 현금영수증 소득공제 계산기 (2026)">
+<meta property="og:description" content="내 총급여와 월세로 세액공제 17%·15%와 현금영수증 소득공제 30% 중 유리한 쪽을 비교합니다.">
+<meta property="og:url" content="https://__SITE_URL__/rent-credit/">
+<meta property="og:image" content="https://__SITE_URL__/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="월세 세액공제 vs 현금영수증 계산기 | 스마트 계산기">
+<meta name="twitter:description" content="2026년 월세 공제 두 가지를 한 번에 비교.">
+<meta name="twitter:image" content="https://__SITE_URL__/assets/og.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "월세 세액공제 vs 현금영수증 소득공제 비교 계산기",
+      "url": "https://__SITE_URL__/rent-credit/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "연말정산",
+      "operatingSystem": "웹 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "browserRequirements": "자바스크립트 필요",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "description": "2026년 기준 월세 세액공제와 월세 현금영수증 소득공제를 같은 조건에서 계산해 예상 환급액과 유리한 쪽을 비교합니다.",
+      "publisher": { "@type": "Organization", "name": "스마트 계산기", "url": "https://__SITE_URL__/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://__SITE_URL__/" },
+        { "@type": "ListItem", "position": 2, "name": "월세 세액공제 계산기", "item": "https://__SITE_URL__/rent-credit/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "월세 세액공제와 현금영수증 소득공제를 둘 다 받을 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "같은 월세로 둘 다 받을 수 없습니다. 세액공제를 받은 월세는 신용카드 등 소득공제 대상에서 제외됩니다. 요건을 갖췄다면 거의 항상 세액공제가 유리합니다." } },
+        { "@type": "Question", "name": "집주인이 현금영수증을 안 해주면 어떻게 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "세입자가 홈택스에서 '주택임차료(월세) 현금영수증 발급신청'을 하면 됩니다. 임대인 동의가 필요 없고, 임대차계약서와 이체 내역을 첨부하면 세무서 확인 후 발급됩니다. 지급일부터 5년 안에 신청할 수 있습니다." } },
+        { "@type": "Question", "name": "월세 세액공제는 누가 받을 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "과세기간 종료일 현재 무주택 세대의 세대주(세대주가 공제를 받지 않으면 요건을 갖춘 세대원)이면서 총급여 8,000만원 이하, 임대차계약서 주소로 전입신고가 되어 있고, 국민주택규모(85㎡) 이하 또는 기준시가 4억원 이하 주택(주거용 오피스텔·고시원 포함)을 임차한 경우입니다." } },
+        { "@type": "Question", "name": "2027년부터 월세 세액공제 한도가 늘어난다던데요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년 세제개편안에 공제 대상 월세 한도를 연 1,000만원에서 1,400만원으로 올리고 청년(15~34세)에게는 총급여와 관계없이 17%를 적용하는 내용이 담겼습니다. 2027년 1월 1일 이후 지급하는 월세분부터 적용되는 안이라, 2026년에 낸 월세는 이 계산기의 1,000만원 한도·15%·17%로 계산해야 합니다." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><span class="brand-mark">계</span>스마트 계산기</a>
+    <nav class="nav" aria-label="계산기 목록">
+      <a href="../salary/">연봉 실수령액</a>
+      <a href="../rent-credit/">월세 세액공제</a>
+      <a href="../jeonse-vs-monthly/">전세 vs 월세</a>
+      <a href="../savings/">적금·예금</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="다크 모드로 전환">☾</button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="위치">
+      <a href="../">홈</a><span>/</span>월세 세액공제 vs 현금영수증
+    </nav>
+
+    <div class="hero">
+      <h1>월세 세액공제 vs 현금영수증 소득공제</h1>
+      <p class="lede">같은 월세로 두 공제를 동시에 받을 수는 없습니다. 내 총급여와 월세를 넣으면 세액공제(17%·15%)와 현금영수증 소득공제(30%) 중 어느 쪽이 얼마나 더 돌려받는지 비교합니다.</p>
+      <span class="stamp">2026년 귀속 기준 · 최종 확인 2026-12-01</span>
+    </div>
+
+    <div class="calc-grid">
+      <form class="card" id="rentForm" autocomplete="off">
+        <div class="card-head"><h2>내 조건 입력</h2><span>연말정산 기준</span></div>
+
+        <div class="field">
+          <label for="gross">총급여 <span class="sub">(비과세 제외, 만원)</span></label>
+          <div class="input-unit">
+            <input type="text" id="gross" inputmode="decimal" value="4000" data-unit="man" autocomplete="off">
+            <span class="unit">만원</span>
+          </div>
+          <span class="unit-hint"></span>
+          <div class="chips" role="group" aria-label="총급여 빠른 선택">
+            <button type="button" class="chip" data-target="#gross" data-fill="3000">3,000만</button>
+            <button type="button" class="chip" data-target="#gross" data-fill="4000">4,000만</button>
+            <button type="button" class="chip" data-target="#gross" data-fill="5500">5,500만</button>
+            <button type="button" class="chip" data-target="#gross" data-fill="7000">7,000만</button>
+            <button type="button" class="chip" data-target="#gross" data-fill="9000">9,000만</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="rent">월세 <span class="sub">(월, 만원)</span></label>
+          <div class="input-unit">
+            <input type="text" id="rent" inputmode="decimal" value="50" data-unit="man" autocomplete="off">
+            <span class="unit">만원</span>
+          </div>
+          <span class="unit-hint"></span>
+          <div class="chips" role="group" aria-label="월세 빠른 선택">
+            <button type="button" class="chip" data-target="#rent" data-fill="30">30만</button>
+            <button type="button" class="chip" data-target="#rent" data-fill="50">50만</button>
+            <button type="button" class="chip" data-target="#rent" data-fill="70">70만</button>
+            <button type="button" class="chip" data-target="#rent" data-fill="100">100만</button>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>세액공제 요건</legend>
+          <div class="field">
+            <label for="owner">무주택 세대주인가요?</label>
+            <select id="owner">
+              <option value="yes" selected>예 — 무주택 세대주(또는 공제를 받지 않는 세대원)</option>
+              <option value="no">아니오 — 세대에 주택이 있거나 세대원</option>
+            </select>
+          </div>
+          <label class="check" for="moveIn">
+            <input type="checkbox" id="moveIn" checked>
+            <span>계약서 주소로 전입신고가 되어 있다
+              <span class="sub">주민등록 주소 = 임대차계약서 주소</span>
+            </span>
+          </label>
+          <div style="height:8px"></div>
+          <label class="check" for="houseOk">
+            <input type="checkbox" id="houseOk" checked>
+            <span>임차한 집이 공제 대상 주택이다
+              <span class="sub">전용 85㎡ 이하 또는 기준시가 4억원 이하 (주거용 오피스텔·고시원 포함)</span>
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="field">
+          <label for="card">월세를 뺀 연간 카드·현금영수증 사용액 <span class="sub">(만원, 선택)</span></label>
+          <div class="input-unit">
+            <input type="text" id="card" inputmode="decimal" value="0" data-unit="man" autocomplete="off">
+            <span class="unit">만원</span>
+          </div>
+          <span class="unit-hint"></span>
+          <p style="margin:8px 0 0;font-size:.78rem;color:var(--muted)">현금영수증 소득공제는 총급여의 25%를 넘은 사용액에만 붙습니다. 신용카드로 쓴 금액 기준으로 계산하니, 모르면 0으로 두세요.</p>
+        </div>
+
+        <button class="btn" type="submit">두 공제 비교하기</button>
+      </form>
+
+      <section class="result-panel" aria-label="비교 결과">
+        <div class="card">
+          <div id="resultCard">
+            <div class="callout good" id="winnerBox" role="status" aria-live="polite" aria-atomic="true">
+              <p><b id="winnerTitle">계산 중…</b><br><span id="winnerDesc" style="font-size:.86rem"></span></p>
+            </div>
+
+            <div class="stat-grid" style="margin-top:14px">
+              <div class="stat"><span class="stat-label">세액공제 환급</span><span class="stat-value pos" id="creditSaving">0원</span></div>
+              <div class="stat"><span class="stat-label" title="월세 현금영수증 소득공제로 줄어드는 세금">현금영수증</span><span class="stat-value" id="cashSaving">0원</span></div>
+            </div>
+
+            <div class="bar-compare" id="bars"></div>
+            <p class="mini-note" id="cashNote" hidden></p>
+
+            <div class="scroll-x">
+              <table class="data">
+                <caption>항목별 비교 (2026년 귀속)</caption>
+                <thead><tr><th scope="col">구분</th><th scope="col">세액공제</th><th scope="col">현금영수증</th></tr></thead>
+                <tbody>
+                  <tr><td>적용 공제율</td><td class="num" id="tRate">-</td><td class="num">30%</td></tr>
+                  <tr><td>공제 대상 금액</td><td class="num" id="tBase">-</td><td class="num" id="tBaseCash">-</td></tr>
+                  <tr><td>공제 금액</td><td class="num" id="tCredit">-</td><td class="num" id="tDeduction">-</td></tr>
+                  <tr><td>예상 절세액 (지방세 포함)</td><td class="num" id="tSaving">-</td><td class="num" id="tSavingCash">-</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <details class="process">
+              <summary>계산 근거 보기</summary>
+              <div class="inner">
+                <div class="kv"><span>연간 월세액</span><b id="dRentYear">-</b></div>
+                <div class="kv"><span>세액공제 한도(연 1,000만원) 적용 후</span><b id="dCreditBase">-</b></div>
+                <div class="kv"><span>세액공제 요건</span><b id="dEligible">-</b></div>
+                <div class="kv"><span>카드 공제 문턱 (총급여 25%)</span><b id="dThreshold">-</b></div>
+                <div class="kv"><span>문턱 충족 후 월세분</span><b id="dRentAbove">-</b></div>
+                <div class="kv"><span>카드 공제 한도</span><b id="dLimit">-</b></div>
+                <div class="kv"><span>내 한계세율</span><b id="dMarginal">-</b></div>
+              </div>
+            </details>
+            <div style="margin-top:12px"><button class="btn ghost" type="button" data-copy="resultCard">결과 복사</button></div>
+          </div>
+
+          <div class="callout warn">
+            <p><b>둘 중 하나만</b> 같은 월세로 두 공제를 함께 받을 수 없습니다. 요건을 갖췄다면 세액공제를 고르고, 요건에서 하나라도 빠지면 현금영수증을 신청하세요.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고">
+      <!-- AD-SLOT: 애드센스 광고 단위 코드를 여기에 넣으세요. -->
+    </aside>
+
+    <section class="card prose">
+      <h2>두 공제는 계산 방식부터 다릅니다</h2>
+      <div class="scroll-x">
+        <table class="data">
+          <caption>월세 세액공제 vs 현금영수증 소득공제 (2026년)</caption>
+          <thead><tr><th scope="col">구분</th><th scope="col">월세 세액공제</th><th scope="col">현금영수증 소득공제</th></tr></thead>
+          <tbody>
+            <tr><td>근거</td><td>조세특례제한법 제95조의2</td><td>조세특례제한법 제126조의2</td></tr>
+            <tr><td>대상</td><td>총급여 8,000만원 이하 무주택 세대주</td><td>근로소득이 있는 거주자</td></tr>
+            <tr><td>공제율</td><td>5,500만원 이하 17%, 8,000만원 이하 15%</td><td>30% (직불카드등사용분)</td></tr>
+            <tr><td>한도</td><td>월세액 연 1,000만원</td><td>카드 공제 전체 한도 연 300만원(총급여 7,000만원 초과 250만원)</td></tr>
+            <tr><td>문턱</td><td>없음</td><td>총급여의 25%를 넘은 사용액부터</td></tr>
+            <tr><td>절세 효과</td><td>공제액만큼 세금이 그대로 줄어듦</td><td>공제액 × 내 세율만큼만 줄어듦</td></tr>
+            <tr><td>신청</td><td>회사에 서류 제출(연말정산)</td><td>홈택스에서 월세 현금영수증 발급신청</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>세액공제는 계산이 끝난 세금에서 바로 빼 주는 반면, 소득공제는 세금을 매기는 기준(과세표준)을 줄입니다. 그래서 같은 30%라도 실제로 돌려받는 금액은 내 세율만큼 작아집니다. 이 계산기는 두 경로의 <b>실제 결정세액 차이</b>를 계산해 비교합니다.</p>
+
+      <h2>거의 항상 세액공제가 유리합니다</h2>
+      <p>세액공제 절세액은 <b>월세 × 15~17%</b>, 현금영수증은 <b>월세 × 30% × 내 세율</b>입니다. 두 값이 같아지는 세율은 50%(17% 구간은 56.7%)인데, 소득세 최고세율이 45%라 세액공제 요건을 갖춘 사람이 현금영수증으로 더 이득 보는 구간은 없습니다.</p>
+      <p>예를 들어 총급여 4,000만원, 월세 50만원(연 600만원)이라면 세액공제는 600만원의 17%인 102만원이 세금에서 빠지고, 현금영수증은 600만원의 30%인 180만원을 소득에서 빼 15% 세율을 곱한 27만원 정도만 줄어듭니다. 지방소득세까지 보면 차이는 더 벌어집니다.</p>
+
+      <h2>세액공제 요건 — 하나라도 빠지면 못 받습니다</h2>
+      <ol>
+        <li><b>소득</b> — 총급여 8,000만원 이하 (종합소득금액 7,000만원 초과자는 제외)</li>
+        <li><b>무주택</b> — 과세기간 종료일(12월 31일) 현재 세대에 주택이 없어야 합니다</li>
+        <li><b>세대주</b> — 세대주 또는 세대주가 공제를 받지 않는 세대원(배우자 요건 별도)</li>
+        <li><b>전입</b> — 임대차계약서 주소로 전입신고, 주민등록 주소와 같아야 합니다</li>
+        <li><b>주택</b> — 전용 85㎡ 이하 또는 기준시가 4억원 이하 (둘 중 하나만 넘지 않으면 됨). 주거용 오피스텔·고시원도 포함</li>
+      </ol>
+      <p>서류는 주민등록표등본, 임대차계약서 사본, 계좌이체 영수증 등 월세 지급 증빙입니다. 회사 연말정산 때 제출합니다.</p>
+
+      <h2>현금영수증 — 요건이 안 될 때의 대안</h2>
+      <p>월세도 현금영수증을 받을 수 있습니다. 집주인이 발급해 주지 않아도 세입자가 홈택스 → 상담·불복·제보 → 현금영수증·신용카드 미발급/발급거부 → <b>주택임차료(월세) 현금영수증 발급신청</b>에서 임대차계약서를 첨부해 신청하면 됩니다. 임대인 동의는 필요 없고, 한 번 신청하면 계약 기간 동안 매달 자동 발급됩니다.</p>
+      <p>발급된 월세는 신용카드 등 소득공제에 들어갑니다. 총급여의 25%를 넘는 사용액부터, 30%를 곱해 소득에서 빼 줍니다. 총급여 8,000만원 초과, 유주택, 전입신고 누락, 넓고 비싼 집처럼 세액공제 요건에서 빠지는 경우에 쓸 수 있는 방법입니다.</p>
+
+      <h2>2027년에 달라지는 것</h2>
+      <p>2026년 세제개편안(2026년 8월 3일 발표)에는 월세 세액공제 대상 월세 한도를 연 1,200만원으로 올리고, 청년(15~34세)에게는 총급여와 관계없이 17%를 적용하는 내용이 담겼습니다. 국회 심의 과정에서 한도는 연 1,400만원까지 늘어난 안이 논의되었습니다. 다만 이는 <b>2027년 1월 1일 이후 지급하는 월세분</b>부터이고, 2026년에 낸 월세는 현행 기준(연 1,000만원, 17%·15%)으로 계산합니다. 개정 내용은 국회 통과 여부에 따라 달라질 수 있습니다.</p>
+
+      <h2>자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>월세 세액공제와 현금영수증 소득공제를 둘 다 받을 수 있나요?</summary>
+          <div class="answer"><p>같은 월세로 둘 다 받을 수 없습니다. 세액공제를 받은 월세는 신용카드 등 소득공제 대상에서 제외됩니다. 요건을 갖췄다면 거의 항상 세액공제가 유리합니다.</p></div>
+        </details>
+        <details>
+          <summary>집주인이 현금영수증을 안 해주면 어떻게 하나요?</summary>
+          <div class="answer"><p>세입자가 홈택스에서 '주택임차료(월세) 현금영수증 발급신청'을 하면 됩니다. 임대인 동의가 필요 없고, 임대차계약서와 이체 내역을 첨부하면 세무서 확인 후 발급됩니다. 지급일부터 5년 안에 신청할 수 있어 지난 연도분도 반영할 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary>월세 세액공제는 누가 받을 수 있나요?</summary>
+          <div class="answer"><p>과세기간 종료일 현재 무주택 세대의 세대주(세대주가 공제를 받지 않으면 요건을 갖춘 세대원)이면서 총급여 8,000만원 이하, 임대차계약서 주소로 전입신고가 되어 있고, 국민주택규모(85㎡) 이하 또는 기준시가 4억원 이하 주택(주거용 오피스텔·고시원 포함)을 임차한 경우입니다.</p></div>
+        </details>
+        <details>
+          <summary>2027년부터 월세 세액공제 한도가 늘어난다던데요?</summary>
+          <div class="answer"><p>2026년 세제개편안에 공제 대상 월세 한도를 연 1,000만원에서 1,200만원(국회 논의에서 1,400만원까지 확대된 안)으로 올리고 청년(15~34세)에게는 총급여와 관계없이 17%를 적용하는 내용이 담겼습니다. 2027년 1월 1일 이후 지급하는 월세분부터 적용되는 안이라, 2026년에 낸 월세는 이 계산기의 1,000만원 한도·15%·17%로 계산해야 합니다.</p></div>
+        </details>
+        <details>
+          <summary>전입신고를 안 하면 아예 못 받나요?</summary>
+          <div class="answer"><p>세액공제는 못 받습니다. 대신 현금영수증 소득공제는 전입신고와 무관하게 계약서상 임차인 명의로 발급받아 신청할 수 있습니다. 이 계산기에서 '전입신고'를 꺼 보면 차이를 볼 수 있습니다.</p></div>
+        </details>
+      </div>
+      <p>월세와 전세 중 어느 쪽이 유리한지는 <a href="../jeonse-vs-monthly/">전세 vs 월세 주거비 계산기</a>에서 비교할 수 있습니다.</p>
+    </section>
+
+    <section class="card">
+      <h2>다른 계산기</h2>
+      <div class="related">
+        <a href="../salary/">연봉 실수령액<small>4대보험·소득세 공제 후 월급</small></a>
+        <a href="../jeonse-vs-monthly/">전세 vs 월세 주거비<small>보증금·대출금리 넣고 비교</small></a>
+        <a href="../savings/">적금·예금 만기 실수령액<small>단리·복리·세금까지</small></a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="바닥글">
+      <a href="../">홈</a>
+      <a href="../salary/">연봉 실수령액</a>
+      <a href="../rent-credit/">월세 세액공제</a>
+      <a href="../jeonse-vs-monthly/">전세 vs 월세</a>
+      <a href="../savings/">적금·예금</a>
+    </nav>
+    <p>스마트 계산기 — 직장인·자취생 필수 계산기. 2026년 귀속 세법·4대보험 요율 기준(최종 확인 2026-12-01).</p>
+    <p>계산 결과는 입력값과 공개된 요율로 만든 참고값입니다. 실제 연말정산 결과와 다를 수 있으며, 세무·법률 자문이 아닙니다. 입력한 값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</p>
+  </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+<script src="../assets/calc-rent.js"></script>
+</body>
+</html>
